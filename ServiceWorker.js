@@ -1,9 +1,9 @@
 const cacheName = "Innate-Compound Words-0.1.0";
 const contentToCache = [
-    "Build/compound-words.loader.js",
-    "Build/compound-words.framework.js",
-    "Build/compound-words.data",
-    "Build/compound-words.wasm",
+    "Build/prepositions.loader.js",
+    "Build/prepositions.framework.js",
+    "Build/prepositions.data",
+    "Build/prepositions.wasm",
     "TemplateData/style.css"
 
 ];
