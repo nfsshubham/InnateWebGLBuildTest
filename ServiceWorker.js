@@ -1,4 +1,4 @@
-const cacheName = "Innate-Compound Words-0.1.0";
+const cacheName = "Innate-Prepositions-0.1.0";
 const contentToCache = [
     "Build/prepositions.loader.js",
     "Build/prepositions.framework.js",
